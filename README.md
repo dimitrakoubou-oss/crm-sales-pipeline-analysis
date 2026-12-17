@@ -5,8 +5,8 @@ This project explores a CRM sales pipeline dataset (from Kaggle) using **Google 
 ## What's Inside This Repository
 
 * **`sql/`** — Eleven BigQuery SQL queries covering conversion rates, win rate, average deal size, total Closed Won revenue, funnel stage counts, pipeline vs. expected revenue, state-level metrics, and Top/Bottom 10 sales reps.
-* **`SQL Cleaned/`** — Eleven CSV outputs generated from the queries and used to build the visuals (`average_deal_size.csv`, `bottom_reps.csv`, `expected_revenue_by_stage.csv`, `lead_conversion_rate.csv`, `opportunities_by_state.csv`, `opportunity_by_stage.csv`, `opportunity_win_rate.csv`, `pipeline_value_by_stage.csv`, `revenue_by_state.csv`, `top_reps.csv`, and `total_revenue.csv`).
-* **Dashboard Screenshots** — Visual previews of the two dashboards (`Sales Perfomance & Executive Overview.png` and `Regional Revenue & Rep Conversion.png`).
+* **`data/`** — Eleven CSV outputs generated from the queries and used to build the visuals (`average_deal_size.csv`, `bottom_reps.csv`, `expected_revenue_by_stage.csv`, `lead_conversion_rate.csv`, `opportunities_by_state.csv`, `opportunity_by_stage.csv`, `opportunity_win_rate.csv`, `pipeline_value_by_stage.csv`, `revenue_by_state.csv`, `top_reps.csv`, and `total_revenue.csv`).
+* **Dashboard Screenshots** — Visual previews of the two dashboards (`Sales Performance & Executive Overview.png` and `Regional Revenue & Rep Conversion.png`).
 
 ## Key Takeaways
 
